@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1140" height="600" viewBox="0 0 1140 600">
+<rect width="1140" height="600" rx="16" fill="#0d1117"/>
+<rect x="18" y="18" width="1104" height="564" rx="14" fill="#151b23" stroke="#30363d"/>
+<circle cx="45" cy="45" r="6" fill="#ff5f57"/><circle cx="65" cy="45" r="6" fill="#febc2e"/><circle cx="85" cy="45" r="6" fill="#28c840"/>
+<text x="112" y="50" font-family="monospace" font-size="15" fill="#8b949e">petar@cachyos: ~/github/profile</text>
+<line x1="38" y1="67" x2="1102" y2="67" stroke="#30363d"/>
+<style>
+  .mono{font-family:ui-monospace,SFMono-Regular,Consolas,Liberation Mono,monospace}
+  .blue{fill:#79c0ff}.muted{fill:#8b949e}.white{fill:#e6edf3}.orange{fill:#ffa657}
+</style>
+
+<text class="mono blue" x="54" y="135" font-size="20" xml:space="preserve">        PPPPPPPPPPPPP</text>
+<text class="mono blue" x="54" y="159" font-size="20" xml:space="preserve">        PP          PP</text>
+<text class="mono blue" x="54" y="183" font-size="20" xml:space="preserve">        PP           PP</text>
+<text class="mono blue" x="54" y="207" font-size="20" xml:space="preserve">        PP           PP</text>
+<text class="mono blue" x="54" y="231" font-size="20" xml:space="preserve">        PP          PP</text>
+<text class="mono blue" x="54" y="255" font-size="20" xml:space="preserve">        PPPPPPPPPPPPP</text>
+<text class="mono blue" x="54" y="279" font-size="20" xml:space="preserve">        PP</text>
+<text class="mono blue" x="54" y="303" font-size="20" xml:space="preserve">        PP</text>
+<text class="mono blue" x="54" y="327" font-size="20" xml:space="preserve">        PP       //  /</text>
+<text class="mono blue" x="54" y="351" font-size="20" xml:space="preserve">        PP      //  /</text>
+<text class="mono blue" x="54" y="375" font-size="20" xml:space="preserve">        PP     //  /</text>
+<text class="mono blue" x="54" y="399" font-size="20" xml:space="preserve">        PP    //  /</text>
+<text class="mono blue" x="54" y="423" font-size="20" xml:space="preserve">        PP   //  /</text>
+<text class="mono blue" x="54" y="447" font-size="20" xml:space="preserve">        PP  //  /</text>
+<text class="mono blue" x="54" y="471" font-size="20" xml:space="preserve">        PP //  /</text>
+<text class="mono blue" x="54" y="495" font-size="20" xml:space="preserve">        PP//  /</text>
+<text class="mono muted" x="63" y="548" font-size="15">build • break • understand • repeat</text>
+<line x1="420" y1="91" x2="420" y2="548" stroke="#30363d"/>
+<text class="mono white" x="452" y="119" font-size="23" font-weight="bold">petar@github</text>
+<text class="mono muted" x="452" y="142" font-size="17">──────────────────────────────────────────────</text>
+<text class="mono orange" x="452" y="180" font-size="17">Role:</text>
+<text class="mono white" x="590" y="180" font-size="17">Computer Science Student</text>
+<text class="mono orange" x="452" y="213" font-size="17">University:</text>
+<text class="mono white" x="590" y="213" font-size="17">PMF Sarajevo</text>
+<text class="mono orange" x="452" y="246" font-size="17">OS:</text>
+<text class="mono white" x="590" y="246" font-size="17">CachyOS Linux</text>
+<text class="mono orange" x="452" y="279" font-size="17">Focus:</text>
+<text class="mono white" x="590" y="279" font-size="17">Cybersecurity + Software Development</text>
+<text class="mono orange" x="452" y="312" font-size="17">Languages:</text>
+<text class="mono white" x="590" y="312" font-size="17">C++, Python</text>
+<text class="mono orange" x="452" y="345" font-size="17">Tools:</text>
+<text class="mono white" x="590" y="345" font-size="17">Linux, Bash, Git</text>
+<text class="mono muted" x="452" y="388" font-size="17">── Currently learning ─────────────────────────</text>
+<text class="mono blue" x="452" y="422" font-size="16">pwn.college          [ binary / systems ]</text>
+<text class="mono blue" x="452" y="454" font-size="16">CyLab Academy        [ security ]</text>
+<text class="mono blue" x="452" y="486" font-size="16">PortSwigger Academy  [ web security ]</text>
+<text class="mono muted" x="452" y="543" font-size="16">status: learning in public  •  progress > perfection</text>
+</svg>
