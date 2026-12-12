@@ -33,7 +33,11 @@ I'm studying Computer Science at **PMF Sarajevo** and building my skills in soft
 
 ## `~/projects`
 
-I'm preparing public documentation for my learning paths and university work. More projects will appear here as they're ready to share.
+| Project | What it is |
+|---|---|
+| [**Portfolio**](https://github.com/PetarKomsic/Portfolio) | Personal portfolio site — [live](https://petarkomsic.github.io/Portfolio/) |
+| [**BiH-Delivery-Optimizer**](https://github.com/PetarKomsic/BiH-Delivery-Optimizer) | College project that optimizes driving routes for distributors in BiH (Python) |
+| [**biblioteka-access**](https://github.com/PetarKomsic/biblioteka-access) | Library management system: SQL extracted from an Access DB, SQLite port and web version |
 
 ---
 
